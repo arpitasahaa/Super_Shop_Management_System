@@ -1,0 +1,4 @@
+1001;Zifan;40000.0;Male
+1002;Rakib;20000.0;Male
+1003;Sabbir;30000.0;Male
+1004;Akil;34000.0;Male
